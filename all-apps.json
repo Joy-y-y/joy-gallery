@@ -1051,6 +1051,24 @@
           "minOSVersion": "16.0"
         }
       ]
+    },
+    {
+      "name": "动漫共和国",
+      "bundleIdentifier": "com.example.dongmangongheguo",
+      "developerName": "oneghg",
+      "subtitle": "海量番剧聚合播放：高清流畅、弹幕互动，支持离线缓存与多端同步",
+      "localizedDescription": "动漫共和国（原 OmoFun）是一款动漫番剧聚合播放应用，收录海量日漫、国创、经典番剧、OVA 与剧场版，热门新番同步更新。支持弹幕、离线缓存、倍速播放与投屏，登录账号后可在多设备间同步观看记录与收藏。",
+      "tintColor": "#54C5F8",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-02T23:02:32Z",
+          "localizedDescription": "动漫共和国 iOS 版 1.0.0",
+          "downloadURL": "https://github.com/Joy-y-y/joy-gallery/releases/download/guoguo-v1.0.0/default.ipa",
+          "size": 37208573,
+          "minOSVersion": "12.0"
+        }
+      ]
     }
   ],
   "news": [
