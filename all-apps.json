@@ -324,6 +324,26 @@
       ]
     },
     {
+      "name": "GuoApp",
+      "bundleIdentifier": "com.yingshib.xg",
+      "developerName": "Xanerix",
+      "subtitle": "小果影视 · 多端影视应用，内置红果站源",
+      "localizedDescription": "小果影视（GuoApp）是一个 Flutter 多端独立影视应用，手机、平板、电脑和电视分别适配。安装包内置红果站源，其余站源以模块形式在「我的 › 模块」中安装。支持多站源搜索、播放、追剧与分集下载（下载自动转成普通 MP4），iOS 版为未签名 IPA，需自行签名或用工具侧载。",
+      "iconURL": "https://raw.githubusercontent.com/Xanerix/guoapp/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#3D4656",
+      "versions": [
+        {
+          "version": "2.0.6",
+          "buildVersion": "118",
+          "date": "2026-12-02T03:56:28Z",
+          "localizedDescription": "更新内容：\n\n- 修复 Android 使用 ExoPlayer 播放视频时自动息屏的问题。\n- 修复 Android ExoPlayer 在部分设备上将视频误判为纯音频仅显示封面、视频轨无法解码或未渲染画面时未自动回退 mpv，以及软解竖屏视频右侧出现绿边的问题（#292）。\n- Android 与 iOS 英文界面下新增「翻译站源内容」开关，使用 ML Kit 设备端翻译在标题和简介下方显示英文，iOS 最低版本升至 15.5（#291，iOS 为开发快照，需在 iOS 实机验证）。\n- 修复英文界面列表分隔符、站源安装失败信息冒号和备份恢复说明句间缺少空格（#291）。\n\n版本 2.0.6+118。安装包内置红果站源，其余站源在 设置 › 站源 › 模块管理 的模块商店安装。\n\nAndroid：\n- *-arm64-v8a.apk：适用于较新的安卓设备\n- *-armeabi-v7a.apk：适用于较老的安卓设备，电视推荐使用此版本\n- *-x86_64.apk：适用于模拟器\n\niOS：\n- *-ios-unsigned.ipa：未签名 IPA，可用相关工具安装\n\nWindows：\n- *-windows-x64-setup.exe：安装包，默认安装到当前用户，无需管理员权限；安装时可改为所有用户\n- *-windows-x64.zip：便携版，解压后运行 guoapp.exe；设置、记录、海报缓存和默认下载都保存在程序旁的 userdata 目录，升级时把旧版的 userdata 目录复制过来即可\n\nmacOS：\n- *-macos-universal.dmg：适用于 macOS 12 及以上的 Apple 芯片和 Intel 电脑，打开后拖入 Applications；未经公证，首次打开前在终端执行 xattr -dr com.apple.quarantine /Applications/小果影视.app\n\nLinux：\n- *-linux-x86_64.AppImage：适用于 x86_64 Linux 桌面（glibc 2.35 及以上），赋予执行权限（chmod +x）后运行\n\nAndroid 签名证书 SHA-256：39ead05821dda5e60c820919eadac0f396edfd4bbf81f764f1d4a12bca889207\n",
+          "downloadURL": "https://github.com/Xanerix/guoapp/releases/download/app-v2.0.6-118/guoapp-2.0.6%2B118-ios-unsigned.ipa",
+          "size": 49682434,
+          "minOSVersion": "15.5"
+        }
+      ]
+    },
+    {
       "name": "iDeck",
       "bundleIdentifier": "com.kuschqin.madeira.steamui",
       "developerName": "kuscholar",
