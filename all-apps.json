@@ -1069,6 +1069,24 @@
           "minOSVersion": "12.0"
         }
       ]
+    },
+    {
+      "name": "SollinPlayer",
+      "bundleIdentifier": "com.leguandev.sollin.v2",
+      "developerName": "leguandev",
+      "subtitle": "全能音乐播放器：多平台音源聚合、智能换源、逐字歌词与 WebDAV 云备份",
+      "localizedDescription": "SollinPlayer 是一款多音源聚合音乐播放器，汇聚 QQ 音乐、网易云音乐、酷狗、酷我、咪咕等多平台音源并支持智能换源。提供 TTML 逐字歌词、10 频段均衡器、下载与本地资料库、全球电台、DLNA 投屏，以及 WebDAV 云备份与多端数据互通。",
+      "tintColor": "#FB5C74",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-03T00:25:02Z",
+          "localizedDescription": "SollinPlayer iOS 版 2.0.0（构建 64）",
+          "downloadURL": "https://github.com/Joy-y-y/joy-gallery/releases/download/sollin-v2.0.0/919D2874-63C6-459C-95E5-0ED135A9FB80-Sollin-2.0.0.64-unsigned.ipa",
+          "size": 24238586,
+          "minOSVersion": "13.0"
+        }
+      ]
     }
   ],
   "news": [
