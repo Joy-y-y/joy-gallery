@@ -111,6 +111,9 @@ def main():
             skipped.append((name, "downloadURL is not a GitHub Release asset"))
             continue
         owner, repo, tag_enc, asset_enc = m.groups()
+        if f"{owner}/{repo}".lower() == "joy-y-y/joy-gallery":
+            current.append((name, "self-hosted in Joy-y-y/joy-gallery (manually managed, e.g. funny-icon builds)"))
+            continue
         old_tag = unquote(tag_enc)
         old_asset = unquote(asset_enc)
 
